@@ -1,0 +1,14 @@
+running on CPU 12
+4Average nanoseconds for 1 NUM_PAGES:  1.627159000000 
+Average nanoseconds for 2 NUM_PAGES:  1.622948500000 
+Average nanoseconds for 4 NUM_PAGES:  1.629491500000 
+Average nanoseconds for 8 NUM_PAGES:  1.622105500000 
+Average nanoseconds for 16 NUM_PAGES:  1.619838125000 
+Average nanoseconds for 32 NUM_PAGES:  1.619687468750 
+Average nanoseconds for 64 NUM_PAGES:  1.844029046875 
+Average nanoseconds for 128 NUM_PAGES:  1.811424656250 
+Average nanoseconds for 256 NUM_PAGES:  1.793624015625 
+Average nanoseconds for 512 NUM_PAGES:  1.983781273437 
+Average nanoseconds for 1024 NUM_PAGES:  3.856755437500 
+Average nanoseconds for 2048 NUM_PAGES:  3.843935342285 
+Average nanoseconds for 4096 NUM_PAGES: 15.333970343262 
